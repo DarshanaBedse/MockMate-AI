@@ -180,7 +180,6 @@ Add actual screenshots of the application here:
 Artificial Intelligence and Machine Learning Graduate
 
 - GitHub: [@DarshanaBedse](https://github.com/DarshanaBedse)
-- LinkedIn: [Add your LinkedIn profile]
 
 ---
 
